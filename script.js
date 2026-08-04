@@ -175,7 +175,8 @@ copiarPix.addEventListener("click", async()=>{
         );
 
         pixMensagem.innerHTML =
-        "💙 Chave PIX copiada!";
+        " 
+        Chave PIX copiada!";
 
         setTimeout(()=>{
 
@@ -988,7 +989,7 @@ confirmarPresenca = async function(){
 
 console.log(
 
-    "%cSistema RSVP carregado com sucesso 💙",
+    "%cSistema RSVP carregado com sucesso ",
 
     "color:#91AFC8;font-size:16px;font-weight:bold;"
 
